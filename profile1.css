@@ -1,0 +1,68 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+button{
+    cursor: pointer;
+}
+body{
+    background-color: aliceblue;
+}
+.container{
+    width: 100%;
+}
+.box{
+    height: 400px;
+    width: 50%;
+    margin: auto;
+    margin-top: 100px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    animation: fad 1.5s ease-out;
+}
+@keyframes fad{
+    0%{
+        top: 0;
+        transform: translatey(-200px);
+    }
+}
+.pink{
+    height: 50px;
+    width: 200px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: pink;
+}
+h3{
+    font-size: 40px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom:20px ;
+}
+p{
+    font-size: 22px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     margin-bottom:20px ;
+}
+.green{
+    height: 50px;
+    width: 200px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: rgb(38, 216, 38);
+}
+@media screen and (max-width: 575.98px) {
+    .box{
+        width: 500px;
+    }
+}
+@media screen and (min-width: 576px) and (max-width: 767.98px){
+    .box{
+        width: 500px;
+    }   
+}

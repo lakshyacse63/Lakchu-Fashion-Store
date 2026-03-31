@@ -1,0 +1,65 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+body{
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    cursor: pointer;
+}
+.box{
+    height: 300px;
+    width: 600px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 180px;
+    background-color: white;
+    animation: fad 1.5s ease-out;
+}
+@keyframes fad{
+    0%{
+        top: 0;
+        transform: translatey(-200px);
+    }
+}
+.fa-circle-check{
+    font-size: 30px;
+    color:green;
+}
+button{
+    height: 40px;
+    width: 200px;
+    margin-top: 20px;
+    border-radius: 7px;
+    background-color: green;
+    color: white;
+}
+h3{
+    font-size: 28px;
+}
+p{
+    line-height: 2;
+    font-size: 23px;
+}
+h3,p{
+    margin-top: 10px;
+}
+@media screen and (max-width: 575.98px) {
+    .box{
+        width: 500px;
+    }
+}
+@media screen and (min-width: 576px) and (max-width: 767.98px){
+    .box{
+        width: 500px;
+    }   
+}

@@ -1,0 +1,91 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+button{
+    cursor: pointer;
+}
+.container{
+    height: 740px;
+    width: 100%;
+    cursor: pointer;
+    /* background: linear-gradient(to bottom,pink,blue); */
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    background-color: white;
+    height: 500px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+input{
+    height: 40px;
+    width: 250px;
+    background-color: rgb(186, 179, 179);
+    border-radius: 5px;
+    color: black;
+    margin-top: 20px;
+    padding-left: 20px;
+}
+.placeholder{
+     color: black;
+}
+.log{
+    height: 40px;
+    width: 250px;
+    margin-top: 20px;
+    border-radius: 5px;
+    color: white;
+    background-color: rgb(185, 5, 89);
+}
+h3{
+    letter-spacing: 1.5px;
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+p{
+    margin-top: 10px;
+    text-align: center;
+}
+.fa-facebook{
+    font-size: 25px;
+    color: blue;
+}
+.fa-google{
+    font-size: 25px;
+    color: orangered;
+}
+.check{
+    margin-top: 20px;
+    height: 40px;
+    width:250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: antiquewhite; */
+}
+label{
+    /* background-color: aqua; */
+    margin-left: 5px;
+}
+input#checkbox{
+    height: 40px;
+    width: 30px;
+    margin-bottom: 20px;
+}
+.box{
+    height: 40px;
+    width: 100px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 10px;
+}
